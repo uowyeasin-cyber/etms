@@ -1,36 +1,32 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Enterprise Employee & Task Management System (ETMS)
 
-## Getting Started
+ETMS-DEV-001 sets up development tooling. The original Next.js starter page remains in place.
 
-First, run the development server:
+## Local setup
 
-```bash
+Use Git and Node.js 26 with its bundled npm to match CI. In a fresh checkout, run these commands from the repository root.
+
+```sh
+npm ci
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [localhost:3000](http://localhost:3000) or the URL printed by Next.js. The existing layout downloads Geist fonts from Google Fonts during compilation. Allow access to fonts.googleapis.com and fonts.gstatic.com.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+No database or environment file is required. If experimenting locally, copy .env.example to .env.local and use synthetic data only. The proposed Supabase variables are unused. Never place secrets in NEXT_PUBLIC_ variables.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Verification
 
-## Learn More
+Run these commands before submitting changes.
 
-To learn more about Next.js, take a look at the following resources:
+```sh
+npm run format:check
+npm run lint
+npm run typecheck
+npm test
+npm run build
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Use `npm run format` to apply Prettier. Type checking generates Next.js route types before running TypeScript. Add Node test files under `tests/*.test.mjs` and run from a Git checkout. After a successful build, use `npm start` to preview production with the development server stopped or on another port.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+See [architecture](docs/architecture.md), [progress](docs/development-progress.md) and [agent rules](AGENTS.md).

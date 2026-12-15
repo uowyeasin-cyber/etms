@@ -39,3 +39,17 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Allow only the root template
+!/.env.example
+*.key
+*.p12
+*.pfx
+*.jks
+*.local.sql
+*.dump
+/.secrets/
+/supabase/.temp/
+/supabase/.branches/
+/test-results/
+/playwright-report/

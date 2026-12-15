@@ -1,0 +1,5 @@
+package-lock.json
+public/
+.next/
+next-env.d.ts
+coverage/
