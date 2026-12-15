@@ -1,6 +1,6 @@
 # Enterprise Employee & Task Management System (ETMS)
 
-ETMS-DEV-001 sets up development tooling. The original Next.js starter page remains in place.
+ETMS-DEV-002 previews the Nexora Global Holdings dashboard using synthetic data. Explore the dashboard at / and the disabled sign-in UI at /login. Search and filters run locally. The CSV export contains a fixed demo summary. No account, permission system or database is connected.
 
 ## Local setup
 

@@ -2,7 +2,7 @@
 
 ## Current implementation
 
-Next.js 16 App Router renders the starter route in src/app. The root layout loads global CSS and Geist fonts. Turbopack processes Tailwind CSS 4. Cache Components and partial prefetching remain enabled. Strict TypeScript resolves @/* to src/*. Public assets live in public/.
+Next.js 16 App Router renders the dashboard and supporting routes in src/app. The client shell handles navigation and in-memory theme state. Record filters and attendance comparisons use client state. Synthetic fixtures live in src/features/demo.ts. The login preview has disabled fields and no submission handler. The root layout loads global CSS and Geist fonts. Turbopack processes Tailwind CSS 4. Cache Components and partial prefetching remain enabled. Strict TypeScript resolves @/* to src/*. Public assets live in public/.
 
 ## Provisional organization
 
